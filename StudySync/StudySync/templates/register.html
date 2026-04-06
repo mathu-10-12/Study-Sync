@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - StudySync</title>
+  <meta name="description" content="Create your StudySync account and start finding study partners." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/login.html">Login</a>
+      </div>
+    </nav>
+    <div class="auth-wrapper">
+      <div class="glass-card auth-card">
+        <div class="steps-container">
+          <div class="step active">1</div>
+          <div class="step">2</div>
+          <div class="step">3</div>
+        </div>
+        <h2>Create Account</h2>
+        <p>Start finding your perfect study partners.</p>
+        <form class="auth-form" id="register-form">
+          <div class="input-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Alex Doe" required>
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@university.edu" required>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Create a password" required minlength="4">
+          </div>
+          <button type="submit" class="btn btn-primary">Continue to Profile Setup <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="auth-footer">
+          Already have an account? <a href="/login.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

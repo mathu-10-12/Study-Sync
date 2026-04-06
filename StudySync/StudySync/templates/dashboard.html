@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - StudySync</title>
+  <meta name="description" content="Your StudySync dashboard – view study stats, partners, and groups." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/dashboard.html" class="active"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="/room.html"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="/progress.html"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="/groups.html"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="/settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/" id="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2 id="user-greeting">Welcome back! 👋</h2>
+          <p style="color: var(--text-secondary); margin:0;">Let's get some focused work done today.</p>
+        </div>
+        <div class="user-profile-sm">
+          <button class="btn-icon"><i class="fa-solid fa-bell"></i></button>
+          <img id="dash-avatar" src="https://ui-avatars.com/api/?name=User&background=8b5cf6&color=fff" alt="Profile" class="avatar dynamic-avatar" />
+        </div>
+      </header>
+
+      <div class="grid-3 mb-3">
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(139, 92, 246, 0.2); color: #c4b5fd;">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Study Hours</h4>
+            <p id="dash-study-hours">0h</p>
+          </div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(59, 130, 246, 0.2); color: #93c5fd;">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Current Streak</h4>
+            <p id="dash-current-streak">0 Days</p>
+          </div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(236, 72, 153, 0.2); color: #f9a8d4;">
+            <i class="fa-solid fa-check-double"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Tasks Done</h4>
+            <p id="tasks-completed">0</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <div style="display: flex; justify-content: space-between; align-items: center;" class="mb-1">
+          <h3>Suggested Partners</h3>
+          <a href="/groups.html" style="color: var(--secondary-accent);">View Groups</a>
+        </div>
+        <div class="grid-3" id="suggested-partners-container">
+          <p style="color: var(--text-secondary); text-align: center; grid-column: 1/-1;">Loading partners...</p>
+        </div>
+      </div>
+
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

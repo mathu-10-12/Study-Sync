@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - StudySync</title>
+  <meta name="description" content="Manage your StudySync account settings." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="/room.html"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="/progress.html"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="/groups.html"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="/settings.html" class="active"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/" id="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2>Settings</h2>
+          <p style="color: var(--text-secondary); margin:0;">Manage your account and preferences.</p>
+        </div>
+        <div class="user-profile-sm">
+          <img id="settings-avatar" src="https://ui-avatars.com/api/?name=User&background=8b5cf6&color=fff" alt="Profile" class="avatar dynamic-avatar" />
+        </div>
+      </header>
+
+      <div class="glass-card mb-3" style="padding: 2rem; max-width: 600px;">
+        <h3>Account Information</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Update your profile settings below.</p>
+
+        <form id="settings-form">
+          <div class="input-group">
+            <label for="update-name">Display Name</label>
+            <input type="text" id="update-name" placeholder="Your name" />
+          </div>
+          <div class="input-group">
+            <label for="update-email">Email Address</label>
+            <input type="email" id="update-email" placeholder="Email" readonly style="opacity: 0.5; cursor: not-allowed;" />
+          </div>
+          <button type="button" class="btn btn-primary" id="settings-save">
+            <i class="fa-solid fa-floppy-disk"></i> Save Changes
+          </button>
+        </form>
+      </div>
+
+      <div class="glass-card" style="padding: 2rem; max-width: 600px; border-color: rgba(239, 68, 68, 0.2);">
+        <h3 style="color: var(--danger);">Danger Zone</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Logging out will clear your session data from this browser.</p>
+        <button class="btn-danger logout-btn" style="padding: 0.75rem 1.5rem; border-radius: 12px; cursor: pointer; font-family: var(--font-body); font-weight: 600;">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

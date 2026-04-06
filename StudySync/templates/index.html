@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySync – Find Your Perfect Study Partner & Grow Together</title>
+  <meta name="description" content="StudySync is a smart platform for students to find study partners, join virtual study rooms, and track academic progress." />
+  <meta name="keywords" content="study partner, study groups, student collaboration, virtual study rooms, StudySync" />
+  <meta name="author" content="StudySync Team" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="StudySync – Smart Study Group Finder" />
+  <meta property="og:description" content="Connect with students, create study groups, and track your progress in real-time." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="/login.html">Login</a>
+        <a href="/register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Find Your Perfect <br/><span class="text-gradient">Study Partner</span> & Grow Together</h1>
+        <p class="hero-subtitle">Match with students who share your courses, goals, and study habits. Create smart study groups and track your progress in real-time.</p>
+        <div class="hero-actions">
+          <a href="/register.html" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#features" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <svg viewBox="0 0 500 500" width="100%" height="auto">
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:0.6" />
+              <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0.6" />
+            </linearGradient>
+            <linearGradient id="gradCard" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:rgba(255,255,255,0.15)"/>
+              <stop offset="100%" style="stop-color:rgba(255,255,255,0.02)"/>
+            </linearGradient>
+          </defs>
+          <circle cx="250" cy="250" r="180" fill="url(#grad1)" opacity="0.4" style="filter:blur(30px)"/>
+          <rect x="120" y="150" width="260" height="200" rx="24" fill="url(#gradCard)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+          <rect x="140" y="210" width="220" height="20" rx="10" fill="rgba(255,255,255,0.1)"/>
+          <rect x="140" y="250" width="160" height="20" rx="10" fill="rgba(255,255,255,0.1)"/>
+          <circle cx="165" cy="180" r="15" fill="#3b82f6" opacity="0.8"/>
+          <circle cx="205" cy="180" r="15" fill="#ec4899" opacity="0.8"/>
+          <circle cx="80" cy="120" r="25" fill="#8b5cf6" opacity="0.8" style="animation: float 5s ease-in-out infinite;"/>
+          <rect x="350" y="300" width="60" height="60" rx="16" fill="#3b82f6" opacity="0.8" style="animation: float 7s ease-in-out infinite;"/>
+          <path d="M400 150 L430 180 L400 210 Z" fill="#ec4899" opacity="0.8" style="animation: float 6s ease-in-out infinite;"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <h2 class="text-center mb-1">Why Choose StudySync?</h2>
+      <p class="text-center text-secondary mb-3">Everything you need to study effectively and collaboratively.</p>
+
+      <div class="features-grid">
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>Smart Matching</h3>
+          <p class="text-secondary">Our algorithm connects you with students based on subject, skill level, and schedule availability for the perfect synergy.</p>
+        </div>
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+          <h3>Study Rooms</h3>
+          <p class="text-secondary">Interactive virtual rooms equipped with shared Pomodoro timers, task checklists, and real-time group chat.</p>
+        </div>
+        <div class="glass-card feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Progress Tracking</h3>
+          <p class="text-secondary">Monitor your individual and group study hours, maintain your streak, and reach your academic goals faster.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 StudySync. Built for students, by students.</p>
+    </footer>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

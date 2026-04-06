@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Groups - StudySync</title>
+  <meta name="description" content="Manage your study groups and collaborate with peers on StudySync." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="/room.html"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="/progress.html"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="/groups.html" class="active"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="/settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/" id="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2>My Study Groups</h2>
+          <p style="color: var(--text-secondary); margin:0;">Collaborate and learn with your peers.</p>
+        </div>
+        <div class="user-profile-sm">
+          <button class="btn btn-primary btn-sm" id="create-group-btn"><i class="fa-solid fa-plus"></i> Create Group</button>
+        </div>
+      </header>
+
+      <div class="grid-3 mb-3" id="groups-container">
+        <p style="color: var(--text-secondary); text-align: center; grid-column: 1/-1;">Loading groups...</p>
+      </div>
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

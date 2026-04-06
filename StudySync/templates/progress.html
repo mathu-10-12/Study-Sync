@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress Tracker - StudySync</title>
+  <meta name="description" content="Track your study hours, streaks, and completed tasks on StudySync." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="/room.html"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="/progress.html" class="active"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="/groups.html"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="/settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/" id="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2>Analytics & Progress</h2>
+          <p style="color: var(--text-secondary); margin:0;">Track your consistency and see your growth.</p>
+        </div>
+        <div class="user-profile-sm">
+          <img src="https://ui-avatars.com/api/?name=User&background=8b5cf6&color=fff" alt="Profile" class="avatar dynamic-avatar" />
+        </div>
+      </header>
+
+      <div class="grid-3 mb-3">
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(139, 92, 246, 0.2); color: #c4b5fd;">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Total Focus Hours</h4>
+            <p id="total-hours">0h</p>
+          </div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(59, 130, 246, 0.2); color: #93c5fd;">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Longest Streak</h4>
+            <p id="longest-streak">0 Days</p>
+          </div>
+        </div>
+        <div class="glass-card stat-card">
+          <div class="stat-icon" style="background: rgba(16, 185, 129, 0.2); color: #a7f3d0;">
+            <i class="fa-solid fa-check-double"></i>
+          </div>
+          <div class="stat-info">
+            <h4>Tasks Completed</h4>
+            <p id="tasks-completed">0</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card mb-3">
+        <h3>Weekly Study Hours</h3>
+        <p style="color: var(--text-secondary); font-size: 0.875rem;">Your focus time breakdown over the last 7 days</p>
+        <div class="chart-container" id="weekly-chart" style="padding-bottom: 2rem;">
+          <!-- Chart bars rendered by JS -->
+        </div>
+      </div>
+
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Setup - StudySync</title>
+  <meta name="description" content="Set up your StudySync profile to find the best study partners." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+    </nav>
+    <div class="auth-wrapper" style="padding-top: 0">
+      <div class="glass-card auth-card" style="max-width: 600px;">
+        <div class="steps-container">
+          <div class="step completed"><i class="fa-solid fa-check"></i></div>
+          <div class="step active">2</div>
+          <div class="step">3</div>
+        </div>
+        <h2>Setup Your Profile</h2>
+        <p>Tell us what you're studying so we can match you.</p>
+
+        <form class="auth-form" id="profile-form">
+          <div class="input-group">
+            <label>Select Your Subject</label>
+            <div class="chip-container">
+              <span class="chip selected">Computer Science</span>
+              <span class="chip">Mathematics</span>
+              <span class="chip">Physics</span>
+              <span class="chip">Data Structures</span>
+              <span class="chip">Biology</span>
+              <span class="chip">History</span>
+              <span class="chip">Chemistry</span>
+              <span class="chip">Literature</span>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="input-group">
+              <label for="level">Skill Level</label>
+              <select id="level">
+                <option>Beginner</option>
+                <option selected>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label for="availability">Availability</label>
+              <select id="availability">
+                <option>Mornings</option>
+                <option selected>Afternoons</option>
+                <option>Evenings</option>
+                <option>Weekends</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="bio">Short Bio</label>
+            <input type="text" id="bio" placeholder="Hi! I'm prepping for finals..." required>
+          </div>
+
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Complete Profile</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Room - StudySync</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span>StudySync</span>
+      </div>
+      <div class="nav-links">
+        <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="room.html" class="active"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="progress.html"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="groups.html"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+    </aside>
+    
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2><i class="fa-solid fa-lock" style="font-size: 1.25rem; color: var(--text-secondary);"></i> CS101 Group Session</h2>
+          <p style="color: var(--text-secondary); margin:0;">4 members • Session active • Studying Algorithms</p>
+        </div>
+        <div class="user-profile-sm">
+          <button class="btn btn-outline" style="padding: 0.5rem 1.25rem; color: #ef4444; border-color: rgba(239, 68, 68, 0.3);">Leave Room</button>
+        </div>
+      </header>
+
+      <div class="study-room-layout">
+        <!-- Main Workspace -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          <div class="glass-card pomodoro-container">
+            <h3 style="color: var(--text-secondary); margin-bottom: 0;">Pomodoro Session</h3>
+            <div class="timer">25:00</div>
+            <div class="timer-controls">
+              <button class="btn btn-primary"><i class="fa-solid fa-play"></i> Start Focus</button>
+              <button class="btn btn-outline"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+            </div>
+            <p style="margin-top: 1.5rem; color: var(--text-secondary); font-size: 0.875rem;">Next break: 5 minutes</p>
+          </div>
+          
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center;" class="mb-1">
+              <h3>Shared Tasks</h3>
+              <button class="btn-icon"><i class="fa-solid fa-plus"></i></button>
+            </div>
+            <div class="task-list">
+              <div class="task-item completed">
+                <input type="checkbox" checked>
+                <span>Read Chapter 4: Linked Lists</span>
+              </div>
+              <div class="task-item">
+                <input type="checkbox">
+                <span>Implement Node Class Outline</span>
+              </div>
+              <div class="task-item">
+                <input type="checkbox">
+                <span>Review Final Project Requirements</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat / Members -->
+        <div class="glass-card chat-container">
+          <div style="border-bottom: 1px solid var(--card-border); padding-bottom: 1rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center;">
+            <h3 style="margin: 0; font-size: 1rem;">Group Chat</h3>
+            <span style="font-size: 0.875rem; color: var(--secondary-accent);"><i class="fa-solid fa-circle"></i> 4 Online</span>
+          </div>
+          <div class="chat-messages">
+            <div class="message">
+              <img src="https://ui-avatars.com/api/?name=Sarah+M&background=ec4899&color=fff" class="avatar" />
+              <div class="message-bubble">Hi everyone! Ready to start? We should probably focus on the Node class first.</div>
+            </div>
+            <div class="message self">
+              <div class="message-bubble">Yes! Let's do a 25min focus sprint then group review.</div>
+            </div>
+            <div class="message">
+              <img src="https://ui-avatars.com/api/?name=David+K&background=3b82f6&color=fff" class="avatar" />
+              <div class="message-bubble">Sounds perfect to me. Running the timer!</div>
+            </div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Type your message...">
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>

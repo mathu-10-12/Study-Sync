@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Room - StudySync</title>
+  <meta name="description" content="Focus with your study group using Pomodoro timer, shared tasks, and real-time chat." />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="logo mb-3">
+        <i class="fa-solid fa-layer-group text-gradient"></i><span><a href="/">StudySync</a></span>
+      </div>
+      <div class="nav-links">
+        <a href="/dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="/room.html" class="active"><i class="fa-solid fa-people-roof"></i> Study Rooms</a>
+        <a href="/progress.html"><i class="fa-solid fa-chart-line"></i> Progress Tracker</a>
+        <a href="/groups.html"><i class="fa-solid fa-user-group"></i> My Groups</a>
+        <a href="/settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/" id="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div>
+          <h2><i class="fa-solid fa-people-roof" style="font-size: 1.25rem; color: var(--primary-accent);"></i> Study Room</h2>
+          <p style="color: var(--text-secondary); margin:0;">Focus, collaborate, and achieve your goals.</p>
+        </div>
+        <div class="user-profile-sm">
+          <a href="/dashboard.html" class="btn-danger"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+        </div>
+      </header>
+
+      <div class="study-room-layout">
+        <!-- Main Workspace -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          <!-- Pomodoro Timer -->
+          <div class="glass-card pomodoro-container">
+            <div class="session-type-btns">
+              <button data-mode="focus" class="active">Focus (25m)</button>
+              <button data-mode="short">Short Break (5m)</button>
+              <button data-mode="long">Long Break (15m)</button>
+            </div>
+            <div class="timer" id="timer-display">25:00</div>
+            <div class="timer-controls">
+              <button class="btn btn-primary" id="timer-start"><i class="fa-solid fa-play"></i> Start Focus</button>
+              <button class="btn btn-outline" id="timer-reset"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+            </div>
+            <p class="timer-label" id="timer-label">Stay focused! Break coming soon.</p>
+          </div>
+
+          <!-- Tasks -->
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center;" class="mb-1">
+              <h3>My Tasks</h3>
+            </div>
+            <div class="add-task-row">
+              <input type="text" id="add-task-input" placeholder="Add a new task..." />
+              <button id="add-task-btn"><i class="fa-solid fa-plus"></i> Add</button>
+            </div>
+            <div class="task-list" id="task-list" style="margin-top: 1rem;">
+              <p style="color: var(--text-secondary); text-align: center;">Loading tasks...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat -->
+        <div class="glass-card chat-container">
+          <div class="chat-header">
+            <h3 style="margin: 0; font-size: 1rem;">Group Chat</h3>
+            <span style="font-size: 0.875rem; color: var(--secondary-accent);"><i class="fa-solid fa-circle"></i> Live</span>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <p style="color: var(--text-secondary); text-align: center; padding: 2rem;">Start a conversation!</p>
+          </div>
+          <div class="chat-input">
+            <input type="text" id="chat-input" placeholder="Type your message...">
+            <button id="chat-send"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
